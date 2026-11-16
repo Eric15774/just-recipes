@@ -30,3 +30,4 @@ servings: "10 quarts"
 ## Notes
 
 - Yield: 10 quarts.
+- Above 1,000 feet, see the canning charts in [High Altitude Cooking and Baking](/by-the-numbers/high-altitude/).

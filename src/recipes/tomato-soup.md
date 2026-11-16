@@ -45,3 +45,7 @@ For the half recipe, add:
 1. Cook the tomatoes, onions, celery, cloves, and parsley, then strain through a food mill.
 2. Stir in the sugar, black pepper, butter, and flour for the batch size you're making.
 3. Let boil, then jar and seal.
+
+## Notes
+
+- Above 1,000 feet, see the canning charts in [High Altitude Cooking and Baking](/by-the-numbers/high-altitude/).

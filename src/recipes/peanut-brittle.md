@@ -32,3 +32,7 @@ Step 3:
 3. Add the Step 2 ingredients and stir constantly until the temperature reaches 300°F. Be careful not to burn the mixture.
 4. Mix the baking soda into the water and vanilla, then add this Step 3 mixture. Stir fast and thoroughly.
 5. Immediately remove the kettle from heat and carefully pour onto about 5 cookie sheets, spreading as thin as possible (one nut thick). Cool, break into pieces, and bag as desired.
+
+## Notes
+
+- 240°F is soft ball stage and 300°F is hard crack. Above 3,000 feet, lower both temperatures as described in [High Altitude Cooking and Baking](/by-the-numbers/high-altitude/). See also [Boiling and Freezing Points](/by-the-numbers/boiling-and-freezing-points/).

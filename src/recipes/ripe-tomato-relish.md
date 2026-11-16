@@ -29,3 +29,4 @@ tags: [relish, canning, tomato, preserves]
 
 - The title says "Ripe" but the original ingredient list calls for green tomatoes. See FIXES.md.
 - Similar to [Green Tomato Relish](/recipes/green-tomato-relish/).
+- Above 1,000 feet, see the canning charts in [High Altitude Cooking and Baking](/by-the-numbers/high-altitude/).

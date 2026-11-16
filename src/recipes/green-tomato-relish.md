@@ -29,3 +29,4 @@ servings: "6 pints"
 
 - Yield: 6 pints.
 - Similar to [Ripe Tomato Relish](/recipes/ripe-tomato-relish/).
+- Above 1,000 feet, see the canning charts in [High Altitude Cooking and Baking](/by-the-numbers/high-altitude/).

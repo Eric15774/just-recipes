@@ -34,3 +34,4 @@ Syrup:
 ## Notes
 
 - The original does not give the number of cucumbers, the brine strength, or the amount of water for the alum and ginger boils.
+- Above 1,000 feet, see the canning charts in [High Altitude Cooking and Baking](/by-the-numbers/high-altitude/).

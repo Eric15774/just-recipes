@@ -31,6 +31,8 @@ Basic kitchen conversions are essential for adjusting recipes, especially when y
 - Celsius to Fahrenheit: (°C × 9/5) + 32 = °F
 - Fahrenheit to Celsius: (°F − 32) × 5/9 = °C
 
+See also [High Altitude Cooking and Baking](/by-the-numbers/high-altitude/) and [Boiling and Freezing Points](/by-the-numbers/boiling-and-freezing-points/).
+
 ## Ingredient Weights
 
 | Ingredient | Amount | Weight |

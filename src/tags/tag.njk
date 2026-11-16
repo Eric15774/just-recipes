@@ -10,6 +10,8 @@ eleventyComputed:
 ---
 <p class="breadcrumb"><a href="/tags/">All tags</a></p>
 <h1>Tagged "{{ tagItem.name }}"</h1>
+{% if tagItem.slug == "candy" %}<p class="muted">Cooking candy? See the sugar stages in <a href="/by-the-numbers/boiling-and-freezing-points/">Boiling and Freezing Points</a> and the candy adjustments in <a href="/by-the-numbers/high-altitude/">High Altitude Cooking and Baking</a>.</p>{% endif %}
+{% if tagItem.slug == "canning" or tagItem.slug == "preserves" %}<p class="muted">Canning above 1,000 feet? See the processing time and pressure charts in <a href="/by-the-numbers/high-altitude/">High Altitude Cooking and Baking</a>.</p>{% endif %}
 <ul class="recipe-index">
   {% for recipe in tagItem.recipes %}
   <li><a href="{{ recipe.url }}">{{ recipe.data.title }}</a> <span class="category-tag">{{ recipe.data.category }}</span></li>
