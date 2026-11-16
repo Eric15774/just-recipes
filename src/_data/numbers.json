@@ -26,8 +26,8 @@
   {
     "group": "Water and Sugar",
     "items": [
-      { "value": "32°F", "label": "Freezing point of water (0°C)." },
-      { "value": "212°F", "label": "Boiling point of water at sea level (100°C). Water boils about 1°F lower for every 500 feet of elevation." },
+      { "value": "32°F", "label": "Freezing point of water (0°C). Dissolved salt, sugar, or alcohol lowers it.", "link": "/by-the-numbers/boiling-and-freezing-points/" },
+      { "value": "212°F", "label": "Boiling point of water at sea level (100°C). Water boils about 1°F lower for every 500 feet of elevation.", "link": "/by-the-numbers/high-altitude/" },
       { "value": "223 to 235°F", "label": "Thread stage. Syrup forms thin threads, used for syrups and glazes." },
       { "value": "235 to 245°F", "label": "Soft ball stage, used for fudge and pralines." },
       { "value": "320 to 340°F", "label": "Sugar begins to caramelize and turn amber." }
