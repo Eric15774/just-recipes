@@ -1,6 +1,6 @@
 ---
 layout: layouts/recipe.njk
-title: Flourless Peanut Butter Cookies
+title: Flourless PB Chocolate Chip Cookies
 category: Cookies Etc.
 tags: [peanut butter, flourless, cookies]
 cook: 15-20 min
