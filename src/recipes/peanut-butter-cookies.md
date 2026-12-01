@@ -16,4 +16,5 @@ cook: 10 min
 ## Directions
 
 1. Mix all together, roll the mixture into small balls.
-2. Bake on a greased cookie sheet for 10 minutes at 350°F.
+2. Flatten cookies slightly with a fork. I like to do it crisscross.
+3. Bake on a greased cookie sheet for 10 minutes at 350°F.
