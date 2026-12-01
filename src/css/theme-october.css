@@ -1,0 +1,62 @@
+/* October: Autumn
+   Deep orange, rust, and dark brown -- leaves and pumpkins. */
+
+html.month-oct {
+  --accent: #a85520;
+  --line: #dbc8a8;
+  --muted: #6e5a3e;
+  --paper: #fdf7ee;
+}
+
+html.month-oct body {
+  background: linear-gradient(180deg, #f2e8d6 0%, var(--paper) 260px);
+}
+
+/* Autumn-leaf stripe under the header */
+html.month-oct .site-header {
+  border-bottom: none;
+  position: relative;
+}
+html.month-oct .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    #c06020 0%, #d48830 20%, #b04020 40%, #8b4513 60%, #d48830 80%, #c06020 100%
+  );
+}
+
+/* Leaf before the site title */
+html.month-oct .site-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em; height: 1.15em;
+  margin-right: 0.3em;
+  vertical-align: -0.15em;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M8 6c8-2 18 2 20 14-4-2-8-2-12 0C12 24 8 26 6 28 5 24 4 14 8 6z' fill='%23c06020'/%3E%3Cpath d='M8 6c3 6 6 12 -2 22' stroke='%238b4513' stroke-width='1.2' fill='none'/%3E%3Cpath d='M14 12c-2 3-3 6-4 8' stroke='%238b4513' stroke-width='0.8' fill='none'/%3E%3Cpath d='M20 10c-2 4-4 7-6 9' stroke='%238b4513' stroke-width='0.8' fill='none'/%3E%3C/svg%3E");
+}
+
+/* Warm autumn accents */
+html.month-oct a { color: var(--accent); }
+html.month-oct .hero .button { background: var(--accent); }
+html.month-oct .recipe h2 { border-bottom-color: #d0ba90; }
+html.month-oct .tag-link:hover .tag,
+html.month-oct .tag-link:focus .tag { background: #8b4513; }
+html.month-oct .recipe-count { color: #c88030; }
+
+/* Footer */
+html.month-oct .site-footer::before {
+  content: "Something good is brewing";
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+  font-style: italic;
+}
+
+@media print {
+  html.month-oct .site-footer::before { content: none; }
+  html.month-oct body { background: white; }
+}

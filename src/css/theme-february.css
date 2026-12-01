@@ -1,0 +1,62 @@
+/* February: Cozy Kitchen
+   Dusty rose and warm cream -- comfort food season. */
+
+html.month-feb {
+  --accent: #a3445a;
+  --line: #e8d4d9;
+  --muted: #8a6872;
+  --paper: #fdf6f7;
+}
+
+html.month-feb body {
+  background: linear-gradient(180deg, #f7eaed 0%, var(--paper) 260px);
+}
+
+/* Rose-stripe ribbon under the header */
+html.month-feb .site-header {
+  border-bottom: none;
+  position: relative;
+}
+html.month-feb .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    #d4a0ad 0%, #eac5cd 35%, #f5dde2 50%, #eac5cd 65%, #d4a0ad 100%
+  );
+}
+
+/* Heart before the site title */
+html.month-feb .site-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.1em; height: 1.1em;
+  margin-right: 0.3em;
+  vertical-align: -0.12em;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 28 C12 24 3 18 3 11 3 7 6 4 10 4c3 0 5 2 6 4 1-2 3-4 6-4 4 0 7 3 7 7 0 7-9 13-13 17z' fill='%23a3445a'/%3E%3C/svg%3E");
+}
+
+/* Rose accents */
+html.month-feb a { color: var(--accent); }
+html.month-feb .hero .button { background: var(--accent); }
+html.month-feb .recipe h2 { border-bottom-color: #e0c8ce; }
+html.month-feb .tag-link:hover .tag,
+html.month-feb .tag-link:focus .tag { background: var(--accent); }
+html.month-feb .recipe-count { color: #c06a7e; }
+
+/* Footer */
+html.month-feb .site-footer::before {
+  content: "Made with love in the Longwell kitchen";
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+  font-style: italic;
+}
+
+@media print {
+  html.month-feb .site-footer::before { content: none; }
+  html.month-feb body { background: white; }
+}

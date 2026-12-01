@@ -1,0 +1,62 @@
+/* May: Garden
+   Leaf green and sunflower -- planting season. */
+
+html.month-may {
+  --accent: #3f7a35;
+  --line: #c8dab0;
+  --muted: #5e7a4e;
+  --paper: #f5faf0;
+}
+
+html.month-may body {
+  background: linear-gradient(180deg, #e8f4de 0%, var(--paper) 260px);
+}
+
+/* Green-and-gold stripe under the header */
+html.month-may .site-header {
+  border-bottom: none;
+  position: relative;
+}
+html.month-may .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    #6aaa50 0%, #a0cc6a 25%, #d4b840 50%, #a0cc6a 75%, #6aaa50 100%
+  );
+}
+
+/* Flower before the site title */
+html.month-may .site-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em; height: 1.15em;
+  margin-right: 0.3em;
+  vertical-align: -0.15em;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='%23d4a030'%3E%3Ccircle cx='16' cy='9' r='4'/%3E%3Ccircle cx='10' cy='14' r='4'/%3E%3Ccircle cx='22' cy='14' r='4'/%3E%3Ccircle cx='12' cy='21' r='4'/%3E%3Ccircle cx='20' cy='21' r='4'/%3E%3C/g%3E%3Ccircle cx='16' cy='15.5' r='3.5' fill='%233f7a35'/%3E%3C/svg%3E");
+}
+
+/* Garden accents */
+html.month-may a { color: var(--accent); }
+html.month-may .hero .button { background: var(--accent); }
+html.month-may .recipe h2 { border-bottom-color: #b8d0a0; }
+html.month-may .tag-link:hover .tag,
+html.month-may .tag-link:focus .tag { background: var(--accent); }
+html.month-may .recipe-count { color: #8aaa40; }
+
+/* Footer */
+html.month-may .site-footer::before {
+  content: "From the garden to the table";
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+  font-style: italic;
+}
+
+@media print {
+  html.month-may .site-footer::before { content: none; }
+  html.month-may body { background: white; }
+}

@@ -1,0 +1,68 @@
+/* December: Holiday
+   Cranberry, evergreen, and gold -- holly and pine. */
+
+html.month-dec {
+  --accent: #9b1c24;
+  --pine: #2f5d3a;
+  --gold: #c8862a;
+  --paper: #fdfbf6;
+  --line: #d9e3d6;
+  --muted: #5e6d58;
+}
+
+html.month-dec body {
+  background: linear-gradient(180deg, #f0f5ed 0%, var(--paper) 260px);
+}
+
+/* Candy-stripe ribbon under the header */
+html.month-dec .site-header {
+  border-bottom: none;
+  position: relative;
+}
+html.month-dec .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--accent) 0 8px,
+    #fff 8px 12px,
+    var(--pine) 12px 20px,
+    #fff 20px 24px
+  );
+}
+
+/* Holly sprig before the site title */
+html.month-dec .site-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  margin-right: 0.35em;
+  vertical-align: -0.15em;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232f5d3a' d='M15 17c-3-1-5-4-5-7l-2 1-1-3-2 1c0 4 3 8 7 9 1 0 2 0 3-1zM17 17c3-1 5-4 5-7l2 1 1-3 2 1c0 4-3 8-7 9-1 0-2 0-3-1z'/%3E%3Ccircle cx='13' cy='20' r='3' fill='%239b1c24'/%3E%3Ccircle cx='19' cy='20' r='3' fill='%239b1c24'/%3E%3Ccircle cx='16' cy='24.5' r='3' fill='%23b8262f'/%3E%3C/svg%3E");
+}
+
+/* Evergreen touches */
+html.month-dec a { color: var(--accent); }
+html.month-dec .hero .button { background: var(--pine); }
+html.month-dec .recipe h2 { border-bottom-color: #d9e3d6; }
+html.month-dec .tag-link:hover .tag,
+html.month-dec .tag-link:focus .tag { background: var(--pine); }
+html.month-dec .recipe-count { color: var(--gold); }
+
+/* Footer */
+html.month-dec .site-footer::before {
+  content: "Happy holidays from the Longwell kitchen";
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--pine);
+  font-style: italic;
+}
+
+@media print {
+  html.month-dec .site-footer::before { content: none; }
+  html.month-dec body { background: white; }
+}

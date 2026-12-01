@@ -1,0 +1,62 @@
+/* January: Winter Comfort
+   Steel blues and warm grays -- hot soup weather. */
+
+html.month-jan {
+  --accent: #3d6a99;
+  --line: #cdd8e4;
+  --muted: #5e6d7a;
+  --paper: #f3f6fa;
+}
+
+html.month-jan body {
+  background: linear-gradient(180deg, #eaf0f7 0%, var(--paper) 260px);
+}
+
+/* Frost stripe under the header */
+html.month-jan .site-header {
+  border-bottom: none;
+  position: relative;
+}
+html.month-jan .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    #a8c4de 0%, #d6e4f0 30%, #fff 50%, #d6e4f0 70%, #a8c4de 100%
+  );
+}
+
+/* Snowflake before the site title */
+html.month-jan .site-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.1em; height: 1.1em;
+  margin-right: 0.3em;
+  vertical-align: -0.12em;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg stroke='%233d6a99' stroke-width='1.8' fill='none' stroke-linecap='round'%3E%3Cline x1='16' y1='3' x2='16' y2='29'/%3E%3Cline x1='4.8' y1='9.5' x2='27.2' y2='22.5'/%3E%3Cline x1='4.8' y1='22.5' x2='27.2' y2='9.5'/%3E%3Cline x1='16' y1='3' x2='13' y2='6'/%3E%3Cline x1='16' y1='3' x2='19' y2='6'/%3E%3Cline x1='16' y1='29' x2='13' y2='26'/%3E%3Cline x1='16' y1='29' x2='19' y2='26'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Blue accents */
+html.month-jan a { color: var(--accent); }
+html.month-jan .hero .button { background: var(--accent); }
+html.month-jan .recipe h2 { border-bottom-color: #c0d0e0; }
+html.month-jan .tag-link:hover .tag,
+html.month-jan .tag-link:focus .tag { background: var(--accent); }
+html.month-jan .recipe-count { color: #5a8ab4; }
+
+/* Footer */
+html.month-jan .site-footer::before {
+  content: "Warm up with something from the Longwell kitchen";
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+  font-style: italic;
+}
+
+@media print {
+  html.month-jan .site-footer::before { content: none; }
+  html.month-jan body { background: white; }
+}

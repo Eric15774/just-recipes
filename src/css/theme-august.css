@@ -1,0 +1,62 @@
+/* August: Peak Harvest
+   Tomato red and deep green -- garden bounty. */
+
+html.month-aug {
+  --accent: #b04535;
+  --line: #e0ccc0;
+  --muted: #7a6050;
+  --paper: #fdf7f2;
+}
+
+html.month-aug body {
+  background: linear-gradient(180deg, #f5ece4 0%, var(--paper) 260px);
+}
+
+/* Red-and-green harvest stripe under the header */
+html.month-aug .site-header {
+  border-bottom: none;
+  position: relative;
+}
+html.month-aug .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    #b04535 0%, #c86a3a 25%, #d4a040 50%, #5a8a3a 75%, #2d6b3a 100%
+  );
+}
+
+/* Tomato before the site title */
+html.month-aug .site-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em; height: 1.15em;
+  margin-right: 0.3em;
+  vertical-align: -0.15em;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='18' rx='10' ry='9' fill='%23c0392b'/%3E%3Cellipse cx='16' cy='18' rx='10' ry='9' fill='%23b04535'/%3E%3Cpath d='M14 10c-1-2 0-4 2-5 2 1 3 3 2 5' fill='%232d6b3a'/%3E%3Cpath d='M18 10c1-2 0-4-2-5-2 1-3 3-2 5' fill='%233a8a4a'/%3E%3C/svg%3E");
+}
+
+/* Warm red accents */
+html.month-aug a { color: var(--accent); }
+html.month-aug .hero .button { background: #2d6b3a; }
+html.month-aug .recipe h2 { border-bottom-color: #d8c0b0; }
+html.month-aug .tag-link:hover .tag,
+html.month-aug .tag-link:focus .tag { background: var(--accent); }
+html.month-aug .recipe-count { color: #d4883a; }
+
+/* Footer */
+html.month-aug .site-footer::before {
+  content: "Peak season in the Longwell kitchen";
+  display: block;
+  margin-bottom: 0.25rem;
+  color: #2d6b3a;
+  font-style: italic;
+}
+
+@media print {
+  html.month-aug .site-footer::before { content: none; }
+  html.month-aug body { background: white; }
+}

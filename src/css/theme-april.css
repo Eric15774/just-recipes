@@ -1,0 +1,62 @@
+/* April: Spring Rain
+   Periwinkle and lavender -- herbs waking up. */
+
+html.month-apr {
+  --accent: #5b6ea8;
+  --line: #d0d4e4;
+  --muted: #6e738a;
+  --paper: #f6f5fb;
+}
+
+html.month-apr body {
+  background: linear-gradient(180deg, #eceaf5 0%, var(--paper) 260px);
+}
+
+/* Lavender mist stripe under the header */
+html.month-apr .site-header {
+  border-bottom: none;
+  position: relative;
+}
+html.month-apr .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    #9aa0cc 0%, #bec0de 35%, #d8d6ea 50%, #bec0de 65%, #9aa0cc 100%
+  );
+}
+
+/* Raindrop before the site title */
+html.month-apr .site-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.0em; height: 1.1em;
+  margin-right: 0.3em;
+  vertical-align: -0.12em;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 4 C16 4 8 16 8 21a8 8 0 0 0 16 0c0-5-8-17-8-17z' fill='%235b6ea8' opacity='0.8'/%3E%3Cellipse cx='13' cy='21' rx='2.5' ry='3' fill='%23fff' opacity='0.3'/%3E%3C/svg%3E");
+}
+
+/* Periwinkle accents */
+html.month-apr a { color: var(--accent); }
+html.month-apr .hero .button { background: var(--accent); }
+html.month-apr .recipe h2 { border-bottom-color: #c8c8e0; }
+html.month-apr .tag-link:hover .tag,
+html.month-apr .tag-link:focus .tag { background: var(--accent); }
+html.month-apr .recipe-count { color: #7a86ba; }
+
+/* Footer */
+html.month-apr .site-footer::before {
+  content: "Growing season is here";
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+  font-style: italic;
+}
+
+@media print {
+  html.month-apr .site-footer::before { content: none; }
+  html.month-apr body { background: white; }
+}

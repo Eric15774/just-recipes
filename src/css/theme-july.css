@@ -1,0 +1,65 @@
+/* July: Cookout
+   Red, navy, and cream -- grilling season. */
+
+html.month-jul {
+  --accent: #2b3a67;
+  --line: #ccd2de;
+  --muted: #5a6378;
+  --paper: #faf8f5;
+}
+
+html.month-jul body {
+  background: linear-gradient(180deg, #eef0f5 0%, var(--paper) 260px);
+}
+
+/* Red-white-blue stripe under the header */
+html.month-jul .site-header {
+  border-bottom: none;
+  position: relative;
+}
+html.month-jul .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(
+    90deg,
+    #bf3a30 0 10px,
+    #fff 10px 15px,
+    #2b3a67 15px 25px,
+    #fff 25px 30px
+  );
+}
+
+/* Star before the site title */
+html.month-jul .site-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.1em; height: 1.1em;
+  margin-right: 0.3em;
+  vertical-align: -0.12em;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 4l3.5 7.5 8 1-6 5.5 1.5 8L16 22l-7 4 1.5-8-6-5.5 8-1z' fill='%23bf3a30'/%3E%3C/svg%3E");
+}
+
+/* Navy and red accents */
+html.month-jul a { color: var(--accent); }
+html.month-jul .hero .button { background: #bf3a30; }
+html.month-jul .recipe h2 { border-bottom-color: #c0c8d8; }
+html.month-jul .tag-link:hover .tag,
+html.month-jul .tag-link:focus .tag { background: var(--accent); }
+html.month-jul .recipe-count { color: #bf3a30; }
+
+/* Footer */
+html.month-jul .site-footer::before {
+  content: "Happy grilling from the Longwell kitchen";
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+  font-style: italic;
+}
+
+@media print {
+  html.month-jul .site-footer::before { content: none; }
+  html.month-jul body { background: white; }
+}

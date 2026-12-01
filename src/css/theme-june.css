@@ -1,0 +1,62 @@
+/* June: Summer Kickoff
+   Sky blue and warm gold -- long evenings. */
+
+html.month-jun {
+  --accent: #3a7fab;
+  --line: #c8dce8;
+  --muted: #5e7a8a;
+  --paper: #f5f9fc;
+}
+
+html.month-jun body {
+  background: linear-gradient(180deg, #e4f0f8 0%, var(--paper) 260px);
+}
+
+/* Sky-and-gold stripe under the header */
+html.month-jun .site-header {
+  border-bottom: none;
+  position: relative;
+}
+html.month-jun .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    #7ab8d8 0%, #a8d4ea 30%, #d8b848 50%, #a8d4ea 70%, #7ab8d8 100%
+  );
+}
+
+/* Sun before the site title */
+html.month-jun .site-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em; height: 1.15em;
+  margin-right: 0.3em;
+  vertical-align: -0.15em;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='6' fill='%23d4a030'/%3E%3Cg stroke='%23d4a030' stroke-width='2' stroke-linecap='round'%3E%3Cline x1='16' y1='3' x2='16' y2='7'/%3E%3Cline x1='16' y1='25' x2='16' y2='29'/%3E%3Cline x1='3' y1='16' x2='7' y2='16'/%3E%3Cline x1='25' y1='16' x2='29' y2='16'/%3E%3Cline x1='7' y1='7' x2='9.8' y2='9.8'/%3E%3Cline x1='22.2' y1='22.2' x2='25' y2='25'/%3E%3Cline x1='7' y1='25' x2='9.8' y2='22.2'/%3E%3Cline x1='22.2' y1='9.8' x2='25' y2='7'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Blue accents */
+html.month-jun a { color: var(--accent); }
+html.month-jun .hero .button { background: var(--accent); }
+html.month-jun .recipe h2 { border-bottom-color: #b8d0e0; }
+html.month-jun .tag-link:hover .tag,
+html.month-jun .tag-link:focus .tag { background: var(--accent); }
+html.month-jun .recipe-count { color: #d4a030; }
+
+/* Footer */
+html.month-jun .site-footer::before {
+  content: "Fire up something good";
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+  font-style: italic;
+}
+
+@media print {
+  html.month-jun .site-footer::before { content: none; }
+  html.month-jun body { background: white; }
+}
