@@ -25,7 +25,6 @@ Recipe files live in `src/recipes/`.
 
 - **Carob Peanut Butter Bars** (`carob-peanut-butter-bars.md`): no temperature or time for toasting the oats. Title was spelled "Carab" in the original.
 - **Communion Bread, Conventional** (`communion-bread-conventional.md`): only "a slow oven until done."
-- **Florence's Rolls** (`florences-rolls.md`): no baking time.
 - **New Dinner Rolls** (`new-dinner-rolls.md`): no baking time. The warming step says to microwave the milk for "10 minutes," probably a typo. Also, quantities were decimals (0.3 cups, 2.3 teaspoons) and were converted to 1/3 cup and 1 packet of yeast. Confirm.
 - **Meatballs** (`meatballs.md`): no cooking time.
 - **Strawberry Jello Pretzel Salad** (`strawberry-jello-pretzel-salad.md`): no crust baking time, only "until toasted."
